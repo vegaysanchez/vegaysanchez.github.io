@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#040b16">
+    <link rel="canonical" href="https://vegaysanchez.github.io/">
+    <meta name="description"
+        content="Vega y Sánchez Consultores S.A.C. (RUC 20536779320) - Consultoría de Gestión Integral del Activo Fijo, Existencias (NIC 16 / NIC 2), Tasaciones RNT/SBS y Saneamiento Tributario en Perú.">
+    <meta name="keywords"
+        content="inventarios, activos fijos, valuaciones, tasaciones, saneamiento contable, ple 7.1 sunat, nic 16, nic 2, sbn, peru">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vegaysanchez.github.io/">
+    <meta property="og:title" content="Vega y Sánchez Consultores S.A.C. | Gestión Integral del Activo Fijo y Existencias">
+    <meta property="og:description"
+        content="Inventario físico con tecnología láser/PWA, conciliación algorítmica, tasaciones RNT/SBS y escudo fiscal Art. 43° LIR. 16 años de experiencia en el Perú.">
+    <meta property="og:image" content="https://vegaysanchez.github.io/img/vanguard-hero-industrial.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <title>Vega y Sánchez Consultores S.A.C. | Ingeniería Patrimonial, Inventarios y Tasaciones RNT</title>
+
+    <link rel="icon" type="image/png" href="img/logo.png">
+
+    <!-- Schema.org JSON-LD B2B -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AccountingService",
+      "name": "Vega y Sánchez Consultores S.A.C.",
+      "taxID": "20536779320",
+      "url": "https://vegaysanchez.github.io/",
+      "logo": "https://vegaysanchez.github.io/img/logo.png",
+      "telephone": "+51997754542",
+      "email": "gvega@vegaysanchez.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle Central Mz. B Lt. 17 Of. 301 Urb. Los Girasoles",
+        "addressLocality": "La Molina, Lima",
+        "addressCountry": "PE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-12.0747",
+        "longitude": "-76.9242"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:30",
+        "closes": "18:00"
+      },
+      "areaServed": "PE",
+      "description": "Empresa peruana especializada en inventario físico y conciliación contable de activos fijos (NIC 16 / SBN) y existencias (NIC 2), valuaciones periciales RNT y saneamiento tributario SUNAT."
+    }
+    </script>
+
+    <!-- Fonts 2026: Display + Body + Precision Tabular Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons (Non-render-blocking) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+
+    <!-- Vanguard 2026 Design System -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar Vanguardia (Single Nav Tree + Native Popover + Anchor Positioning) -->
+    <header class="site-header" id="navbar">
+        <div class="header-inner">
+            <a href="index.html" class="brand-pill" aria-label="Vega y Sánchez Consultores S.A.C. — Inicio">
+                <img src="img/logo.png" alt="Vega y Sánchez Consultores S.A.C." class="nav-logo-img" width="204" height="110">
+            </a>
+
+            <nav class="site-nav" aria-label="Navegación principal">
+                <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                    <span>Menú</span>
+                </button>
+
+                <ul id="site-menu" class="site-menu" popover="auto">
+                    <li><a href="index.html" class="nav-link active" aria-current="page">Inicio</a></li>
+                    <li><a href="quienes-somos.html" class="nav-link">Quiénes Somos</a></li>
+                    <li class="nav-dropdown">
+                        <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="services-menu" popovertarget="services-menu">
+                            <span>Servicios</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul id="services-menu" class="dropdown-list">
+                            <li><a href="inventarios.html#activos-fijos">Inventario físico y conciliación del activo fijo</a></li>
+                            <li><a href="inventarios.html#existencias">Inventario físico y conciliación de existencias</a></li>
+                            <li><a href="valuaciones.html">Tasación de activos fijos y existencias</a></li>
+                            <li><a href="saneamiento.html">Digitación y escaneo documental SUNAT</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="software.html" class="nav-link">Tecnología SGAF</a></li>
+                    <li><a href="experiencia.html" class="nav-link">Experiencia</a></li>
+                    <li><a href="oportunidad-laboral.html" class="nav-link">Talento</a></li>
+                    <li><a href="contacto.html" class="nav-link btn-nav">Contáctenos</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <main>
+        <!-- HERO KEYNOTE (LCP Optimizado con <picture fetchpriority="high"> + Canvas Geodésico) -->
+        <section class="vanguard-hero">
+            <picture class="hero-media">
+                <source srcset="img/vanguard-hero-industrial.webp" type="image/webp">
+                <img src="img/vanguard-hero-industrial.jpg"
+                    alt="Infraestructura industrial de gran escala auditada por Vega y Sánchez Consultores S.A.C."
+                    width="1600" height="900" fetchpriority="high" decoding="async">
+            </picture>
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <canvas id="vanguard-orbital-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+            <div class="container hero-grid-shell">
+                <div class="hero-content">
+                    <div class="hero-pill">
+                        <span class="hero-pill-dot" aria-hidden="true"></span>
+                        <span>RUC 20536779320 · <span class="current-years-exp">16</span> AÑOS EN EL PERÚ · SUITE SGAF v5.5.0</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Ingeniería Patrimonial y Control de Activos de <span class="hero-title-accent">Precisión Corporativa</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Integramos brigadas especializadas en planta, conciliación algorítmica ERP, tasaciones bajo RNT/SBS REPEV y saneamiento tributario SUNAT en un ecosistema tecnológico soberano.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="contacto.html" class="btn btn-burgundy">
+                            <i class="fas fa-file-invoice-dollar" aria-hidden="true"></i> Solicitar Cotización
+                        </a>
+                        <a href="#simulador-roi" class="btn btn-ghost-dark">
+                            <i class="fas fa-calculator" aria-hidden="true"></i> Simular Escudo Fiscal
+                        </a>
+                        <a href="Brochure_Corporativo_Vega_y_Sanchez_2026.pdf" download class="btn btn-brochure">
+                            <i class="fas fa-file-pdf" aria-hidden="true"></i> Brochure Corporativo (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="telemetry-strip" aria-label="Indicadores operativos institucionales">
+                    <div class="telemetry-item">
+                        <span class="telemetry-val"><span class="current-years-exp">16</span>+ AÑOS</span>
+                        <span class="telemetry-lbl">Trayectoria continua (2010–<span class="current-year">2026</span>)</span>
+                    </div>
+                    <div class="telemetry-item">
+                        <span class="telemetry-val">50+ EMPRESAS</span>
+                        <span class="telemetry-lbl">Minería, Energía, Industria y Banca</span>
+                    </div>
+                    <div class="telemetry-item">
+                        <span class="telemetry-val">~2.2 s</span>
+                        <span class="telemetry-lbl">Cruce exacto SGAF por serie/plaqueta (15k bienes)</span>
+                    </div>
+                    <div class="telemetry-item">
+                        <span class="telemetry-val">NIC 16 / RNT</span>
+                        <span class="telemetry-lbl">Cumplimiento SUNAT PLE &amp; REPEV SBS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CINTA DUAL INFINITA DE CONFIANZA CORPORATIVA -->
+        <section class="marquee-section" aria-label="Empresas e instituciones que confían en Vega y Sánchez">
+            <div class="container">
+                <div class="marquee-top-row">
+                    <div>
+                        <span class="eyebrow" style="margin-block-end: 0.3rem;">Confianza Corporativa Verificada</span>
+                        <h2 class="marquee-heading">Empresas e instituciones líderes en todo el Perú confían en nuestra firma</h2>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap;">
+                        <button type="button" id="btn-marquee-toggle" class="marquee-toggle" aria-pressed="false">
+                            <i class="fas fa-pause" aria-hidden="true"></i> Pausar carrusel
+                        </button>
+                        <a href="experiencia.html" class="service-card-link" style="margin-block-start: 0;">
+                            Ver los 50+ clientes <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="marquee-viewport" id="clients-marquee">
+                    <div class="marquee-track dir-left">
+                        <div class="marquee-logo-chip"><picture><source srcset="img/luz-del-sur.webp" type="image/webp"><img src="img/luz-del-sur.png" alt="Luz del Sur" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/rdde.webp" type="image/webp"><img src="img/rdde.png" alt="RDDE" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b6_01.webp" type="image/webp"><img src="img/b6_01.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b6_02.webp" type="image/webp"><img src="img/b6_02.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b6_03.webp" type="image/webp"><img src="img/b6_03.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b6_04.webp" type="image/webp"><img src="img/b6_04.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b6_05.webp" type="image/webp"><img src="img/b6_05.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b7_01.webp" type="image/webp"><img src="img/b7_01.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b7_02.webp" type="image/webp"><img src="img/b7_02.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b7_03.webp" type="image/webp"><img src="img/b7_03.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b7_04.webp" type="image/webp"><img src="img/b7_04.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b8_01.webp" type="image/webp"><img src="img/b8_01.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <!-- Duplicación para bucle continuo -->
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/luz-del-sur.webp" type="image/webp"><img src="img/luz-del-sur.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/rdde.webp" type="image/webp"><img src="img/rdde.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b6_01.webp" type="image/webp"><img src="img/b6_01.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b6_02.webp" type="image/webp"><img src="img/b6_02.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b6_03.webp" type="image/webp"><img src="img/b6_03.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b6_04.webp" type="image/webp"><img src="img/b6_04.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b6_05.webp" type="image/webp"><img src="img/b6_05.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b7_01.webp" type="image/webp"><img src="img/b7_01.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b7_02.webp" type="image/webp"><img src="img/b7_02.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b7_03.webp" type="image/webp"><img src="img/b7_03.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b7_04.webp" type="image/webp"><img src="img/b7_04.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b8_01.webp" type="image/webp"><img src="img/b8_01.png" alt="" decoding="async"></picture></div>
+                    </div>
+
+                    <div class="marquee-track dir-right">
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b6_06.webp" type="image/webp"><img src="img/b6_06.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b6_07.webp" type="image/webp"><img src="img/b6_07.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b6_08.webp" type="image/webp"><img src="img/b6_08.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b7_05.webp" type="image/webp"><img src="img/b7_05.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b7_06.webp" type="image/webp"><img src="img/b7_06.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b7_07.webp" type="image/webp"><img src="img/b7_07.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b8_02.webp" type="image/webp"><img src="img/b8_02.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b8_03.webp" type="image/webp"><img src="img/b8_03.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b8_04.webp" type="image/webp"><img src="img/b8_04.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b8_05.webp" type="image/webp"><img src="img/b8_05.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b8_06.webp" type="image/webp"><img src="img/b8_06.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip"><picture><source srcset="img/b8_07.webp" type="image/webp"><img src="img/b8_07.png" alt="Cliente Corporativo" decoding="async"></picture></div>
+                        <!-- Duplicación para bucle continuo -->
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b6_06.webp" type="image/webp"><img src="img/b6_06.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b6_07.webp" type="image/webp"><img src="img/b6_07.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b6_08.webp" type="image/webp"><img src="img/b6_08.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b7_05.webp" type="image/webp"><img src="img/b7_05.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b7_06.webp" type="image/webp"><img src="img/b7_06.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b7_07.webp" type="image/webp"><img src="img/b7_07.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b8_02.webp" type="image/webp"><img src="img/b8_02.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b8_03.webp" type="image/webp"><img src="img/b8_03.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b8_04.webp" type="image/webp"><img src="img/b8_04.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b8_05.webp" type="image/webp"><img src="img/b8_05.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b8_06.webp" type="image/webp"><img src="img/b8_06.png" alt="" decoding="async"></picture></div>
+                        <div class="marquee-logo-chip" aria-hidden="true"><picture><source srcset="img/b8_07.webp" type="image/webp"><img src="img/b8_07.png" alt="" decoding="async"></picture></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENTO GRID: LOS 4 SERVICIOS OFICIALES -->
+        <section class="section bg-light cv-section" id="servicios">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Portafolio de Especialidades</span>
+                    <h2 class="section-title">Cuatro Soluciones Integradas de Control Patrimonial</h2>
+                    <p class="section-subtitle">Metodología pericial alineada a NIIF (NIC 16 / NIC 2), Reglamento Nacional de Tasaciones y requerimientos de fiscalización SUNAT.</p>
+                </div>
+
+                <div class="bento-grid-4">
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">NIC 16 · PLE 070100 · SBN</span>
+                        <div class="card-icon-wrap"><i class="fas fa-boxes" aria-hidden="true"></i></div>
+                        <h3>Inventario Físico y Conciliación del Activo Fijo</h3>
+                        <p>Levantamiento al 100%, etiquetado de alta adherencia Code 128B / QR o placas metálicas remachadas, y conciliación algorítmica contra libros ERP (SAP, Concar, Oracle).</p>
+                        <a href="inventarios.html#activos-fijos" class="service-card-link">Explorar servicio <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">NIC 2 · PLE 120100 · FEFO</span>
+                        <div class="card-icon-wrap"><i class="fas fa-warehouse" aria-hidden="true"></i></div>
+                        <h3>Inventario Físico y Conciliación de Existencias</h3>
+                        <p>Toma de inventarios en almacenes y centros de distribución mediante doble conteo ciego, corte documentario estricto, control de lotes y sustento de mermas/desmedros.</p>
+                        <a href="inventarios.html#existencias" class="service-card-link">Explorar servicio <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">RNT · REPEV SBS · CIP / CAP</span>
+                        <div class="card-icon-wrap"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
+                        <h3>Tasación de Activos Fijos y Existencias</h3>
+                        <p>Valuaciones comerciales y reglamentarias de predios, plantas industriales, maquinaria y flotas bajo la R.M. N° 172-2016-VIVIENDA por peritos adscritos REPEV SBS.</p>
+                        <a href="valuaciones.html" class="service-card-link">Explorar servicio <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">FEHACIENCIA SUNAT · ART. 43°</span>
+                        <div class="card-icon-wrap"><i class="fas fa-file-invoice" aria-hidden="true"></i></div>
+                        <h3>Digitación y Escaneo Documental del Activo Fijo</h3>
+                        <p>Digitalización en alta resolución, indexación de comprobantes y vínculo físico-contable de facturas, DUA y contratos de leasing para sustento tributario ante auditorías.</p>
+                        <a href="saneamiento.html" class="service-card-link">Explorar servicio <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCROLLYTELLING OPERATIVO + EVIDENCIA REAL DE BRIGADAS V&S -->
+        <section class="section bg-white cv-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Operación Real en Campo y Gabinete</span>
+                    <h2 class="section-title">Del Piso de Planta al Balance Auditado</h2>
+                    <p class="section-subtitle">Firma 100% peruana con cobertura nacional en Costa, Sierra minera y Selva: honorarios competitivos libres de regalías internacionales y control total con tecnología propia.</p>
+                </div>
+
+                <div class="story-layout">
+                    <div class="story-steps">
+                        <div class="story-step reveal-card">
+                            <div class="story-step-num">FASE 01 · LEVANTAMIENTO ZERO-TRUST</div>
+                            <h3>Plaqueteo físico, foto forense y serie fabril</h3>
+                            <p>Nuestras brigadas operan en almacenes, socavones y sedes remotas aun sin internet, capturando series fabriles, estado de conservación RNT y geolocalización cifrada en AES-256-GCM.</p>
+                        </div>
+                        <div class="story-step reveal-card">
+                            <div class="story-step-num">FASE 02 · MOTOR HÚNGARO MULTINIVEL</div>
+                            <h3>Cruce exacto vs. libros ERP sin falsos faltantes</h3>
+                            <p>SGAF segrega automáticamente cuentas no inventariables (Fase 0), vincula series y placas, aplica emparejamiento bipartito óptimo por familias industriales y respeta jerarquías NIC 16 Padre-Hijo.</p>
+                        </div>
+                        <div class="story-step reveal-card">
+                            <div class="story-step-num">FASE 03 · TASACIÓN COLEGIADA RNT</div>
+                            <h3>Homologación de mercado y Ross-Heidecke</h3>
+                            <p>Peritos CIP, CAP y REPEV SBS determinan Valores de Reposición a Nuevo, sumas asegurables TREC, valores comerciales con comparables verificables y revaluaciones voluntarias NIC 16 / NIC 12.</p>
+                        </div>
+                        <div class="story-step reveal-card">
+                            <div class="story-step-num">FASE 04 · BLINDAJE SUNAT &amp; AUDITORÍA</div>
+                            <h3>Libros Electrónicos PLE, PCGE y Cédula NIC 12</h3>
+                            <p>Entrega ejecutiva con PLE 070100 (36 campos), PLE 070400 Leasing, PLE 120100 Kardex, asientos PCGE cuadrados, carga masiva SAP AS02 e informes firmados listos para auditoría.</p>
+                        </div>
+                    </div>
+
+                    <div class="field-evidence-stack">
+                        <figure class="photo-frame-card reveal-card">
+                            <img src="img/img-servicios_optimized.jpg"
+                                alt="Brigada Vega y Sánchez Consultores S.A.C. ejecutando inventario físico en almacén de gran altura"
+                                width="1000" height="800" loading="lazy" decoding="async">
+                            <figcaption class="photo-frame-caption">
+                                <span><strong>Operación en Almacén de Alta Altura</strong> · Conteo e identificación física con equipo propio</span>
+                                <span class="mono-tag">NIC 2 / 16</span>
+                            </figcaption>
+                        </figure>
+
+                        <div class="evidence-mini-grid">
+                            <figure class="photo-frame-card reveal-card">
+                                <img src="img/img-sercio-2_optimized.jpg"
+                                    alt="Equipo Vega y Sánchez verificando existencias y racks industriales en planta"
+                                    width="1000" height="800" loading="lazy" decoding="async">
+                                <figcaption class="photo-frame-caption">
+                                    <span><strong>Verificación de Lotes</strong> · Toma en piso</span>
+                                </figcaption>
+                            </figure>
+                            <figure class="photo-frame-card reveal-card">
+                                <img src="img/imgnnsootr.jpg"
+                                    alt="Consultores Vega y Sánchez realizando cruce contable en tiempo real en instalaciones del cliente"
+                                    width="1204" height="864" loading="lazy" decoding="async">
+                                <figcaption class="photo-frame-caption">
+                                    <span><strong>Auditoría en Sitio</strong> · Conciliación directa</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SIMULADOR EJECUTIVO DE ESCUDO FISCAL (COCKPIT FINANCIERO 29.5% I.R.) -->
+        <section class="roi-section cv-section" id="simulador-roi">
+            <div class="container">
+                <div class="section-header" style="margin-block-end: 2.25rem;">
+                    <span class="eyebrow">Simulador Financiero Art. 43° LIR</span>
+                    <h2 class="section-title">Calculadora de Escudo Fiscal y Eficiencia Patrimonial</h2>
+                    <p class="section-subtitle">Estime el ahorro potencial en Impuesto a la Renta (<span class="mono-tag">29.5%</span> Régimen General) al sanear y dar de baja técnica bienes obsoletos o en desuso con respaldo colegiado.</p>
+                </div>
+
+                <div class="roi-presets" role="group" aria-label="Escenarios rápidos de simulación">
+                    <button type="button" class="roi-preset-btn" aria-pressed="false" data-items="500" data-vneto="900000" data-obs="8">Escenario Pyme (500 bienes)</button>
+                    <button type="button" class="roi-preset-btn is-active" aria-pressed="true" data-items="1200" data-vneto="2500000" data-obs="10">Planta Corporativa (1,200 bienes)</button>
+                    <button type="button" class="roi-preset-btn" aria-pressed="false" data-items="6500" data-vneto="14500000" data-obs="12">Operación Minera / Multi-sede (6,500 bienes)</button>
+                </div>
+
+                <div class="roi-grid">
+                    <div class="roi-card">
+                        <div class="roi-field">
+                            <label for="rng-roi-items">
+                                <span>1. Volumen Estimado de Activos Fijos / Ítems</span>
+                                <strong id="lbl-roi-items" class="mono-tag">1,200 bienes</strong>
+                            </label>
+                            <input type="range" id="rng-roi-items" min="100" max="20000" step="100" value="1200" oninput="updateRoiSimulator()" onchange="updateRoiSimulator()">
+                        </div>
+
+                        <div class="roi-field">
+                            <label for="rng-roi-vneto">
+                                <span>2. Valor Neto Contable Mueble / Maquinaria (S/)</span>
+                                <strong id="lbl-roi-vneto" class="mono-tag">S/ 2,500,000</strong>
+                            </label>
+                            <input type="range" id="rng-roi-vneto" min="100000" max="30000000" step="100000" value="2500000" oninput="updateRoiSimulator()" onchange="updateRoiSimulator()">
+                        </div>
+
+                        <div class="roi-field" style="margin-block-end: 0.75rem;">
+                            <label for="rng-roi-obs">
+                                <span>3. % Estimado de Bienes Obsoletos / Fuera de Uso</span>
+                                <strong id="lbl-roi-obs" class="mono-tag">10%</strong>
+                            </label>
+                            <input type="range" id="rng-roi-obs" min="2" max="35" step="1" value="10" oninput="updateRoiSimulator()" onchange="updateRoiSimulator()">
+                        </div>
+
+                        <p class="roi-disclaimer">
+                            * Estimación referencial sujeta a empresa en Régimen General (tasa 29.5% I.R.) con renta neta imponible positiva, calculada sobre el valor neto tributario por depreciar sustentado mediante Informe Técnico de Profesional Colegiado competente (Art. 43° TUO LIR / Art. 22° inc. i RIR).
+                        </p>
+                    </div>
+
+                    <div class="roi-result-panel">
+                        <div>
+                            <span class="mono-tag" style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #cbd5e1;">
+                                Ahorro Tributario Potencial (29.5% I.R.)
+                            </span>
+                            <div class="roi-kpi-header">
+                                <div class="roi-kpi-big" id="out-roi-shield">S/ 73,750.00</div>
+                                <div class="roi-ring" id="out-roi-ring" role="img" aria-label="Porcentaje estimado de bienes candidatos a baja tributaria: 10%">10%</div>
+                            </div>
+
+                            <div class="roi-sub-row">
+                                <span style="color: #cbd5e1;">Base Contable Deducible Estimada:</span>
+                                <strong id="out-roi-base">S/ 250,000.00</strong>
+                            </div>
+                            <div class="roi-sub-row">
+                                <span style="color: #cbd5e1;">Bienes Estimados para Baja Técnica:</span>
+                                <strong id="out-roi-obs-count">~120 ítems</strong>
+                            </div>
+                            <div class="roi-sub-row">
+                                <span style="color: #cbd5e1;">Plazo Estimado de Brigadas V&amp;S:</span>
+                                <strong id="out-roi-days">6 días hábiles aprox. (1 brigada)</strong>
+                            </div>
+                            <div class="roi-sub-row">
+                                <span style="color: #cbd5e1;">Entregables Incluidos:</span>
+                                <strong>PLE 7.1 + PCGE + Informe CIP</strong>
+                            </div>
+                        </div>
+
+                        <a id="btn-roi-wa" href="https://wa.me/51997754542" target="_blank" rel="noopener" class="btn btn-gold" style="width: 100%; margin-block-start: 1.4rem;">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i> Solicitar Propuesta con esta Simulación
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VITRINA TECNOLÓGICA SGAF v5.5.0 (STYLE: NVIDIA ENGINEERING SHOWCASE) -->
+        <section class="section bg-obsidian cv-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Ingeniería de Software Propia</span>
+                    <h2 class="section-title">Ecosistema Tecnológico SGAF v5.5.0</h2>
+                    <p class="section-subtitle">Software propietario desarrollado en el Perú para procesar decenas de miles de registros en segundos, con cifrado de extremo a extremo y cero exposición en nubes de terceros.</p>
+                </div>
+
+                <div class="showcase-banner reveal-card">
+                    <div class="showcase-visual">
+                        <picture>
+                            <source srcset="img/vanguard-sgaf-command.webp" type="image/webp">
+                            <img src="img/vanguard-sgaf-command.jpg"
+                                alt="Visualización 3D del ecosistema SGAF Studio y Terminal de Campo"
+                                width="1600" height="900" loading="lazy" decoding="async">
+                        </picture>
+                    </div>
+                    <div>
+                        <span class="badge-normative"><i class="fas fa-microchip" aria-hidden="true"></i> Arquitectura Soberana $0.00 Nube</span>
+                        <h3 style="color: #ffffff; font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.85rem); margin-block-end: 0.9rem;">
+                            Control total desde la tablet en planta hasta los libros electrónicos SUNAT
+                        </h3>
+                        <p style="color: #cbd5e1; margin-block-end: 1.4rem;">
+                            Cada captura se autentica con cadena criptográfica <span class="mono-tag">SHA-256</span> y <span class="mono-tag">AES-256-GCM + RSA-2048</span>, conciliándose localmente con algoritmo Húngaro y emisión instantánea de entregables auditables.
+                        </p>
+                        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                            <a href="software.html" class="btn btn-burgundy">Conocer Arquitectura</a>
+                            <a href="dashboard.html" class="btn btn-ghost-dark">Probar Sandbox Web</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bento-grid-3">
+                    <article class="spotlight-card reveal-card">
+                        <span class="card-badge-mono">WINDOWS X64 · OFFLINE</span>
+                        <div class="card-icon-wrap"><i class="fas fa-desktop" aria-hidden="true"></i></div>
+                        <h3>SGAF Studio Desktop</h3>
+                        <p>Motor consolidado para conciliación masiva, tasación Ross-Heidecke (R.M. 172-2016-VIVIENDA), cédula NIC 12, bajas SBN/RAEE y expedientes Word/Excel/PLE sin fuga de datos.</p>
+                        <a href="software.html" class="service-card-link">Especificaciones técnicas <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="spotlight-card reveal-card">
+                        <span class="card-badge-mono">PWA ZERO-TRUST · AES-256</span>
+                        <div class="card-icon-wrap"><i class="fas fa-mobile-alt" aria-hidden="true"></i></div>
+                        <h3>Terminal Móvil de Campo</h3>
+                        <p>Aplicación instalable offline para brigadas con enrolamiento por QR firmado, lectura láser HID/cámara, impresión térmica ZPL II y envío cifrado en deltas.</p>
+                        <a href="tutorial-campo.html" class="service-card-link">Ver guía operativa <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="spotlight-card reveal-card">
+                        <span class="card-badge-mono">C-LEVEL · WEB WORKER</span>
+                        <div class="card-icon-wrap"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+                        <h3>Dashboard Gerencial Web</h3>
+                        <p>Consola interactiva local en navegador para importar libros Excel, conciliar con Web Worker, tasar bajo Ross-Heidecke, simular Art. 43° LIR y exportar PLE 070100 y 070400.</p>
+                        <a href="dashboard.html" class="service-card-link">Abrir Sandbox en vivo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="cta-section cv-section">
+            <div class="cta-content">
+                <span class="eyebrow" style="color: var(--accent-light);">Atención Directa Gerencial</span>
+                <h2>¿Listo para blindar su patrimonio e inventarios con rigor técnico?</h2>
+                <p>Reciba una propuesta técnico-económica adaptada a la escala de sus sedes, almacenes y plazos de auditoría.</p>
+                <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem;">
+                    <a href="contacto.html" class="btn btn-white">Solicitar Cotización Formal</a>
+                    <a href="https://wa.me/51997754542" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp Gerencia
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER MAESTRO CANÓNICO -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <img src="img/logo.png" alt="Vega y Sánchez Consultores S.A.C." width="204" height="110" loading="lazy">
+                        <span>Vega y Sánchez Consultores S.A.C.</span>
+                    </div>
+                    <p>Consultoría de Gestión Integral del Activo Fijo y Existencias (RUC 20536779320). Comprometidos con la excelencia pericial y la satisfacción de nuestros clientes en todo el Perú.</p>
+                    <div class="footer-social">
+                        <a href="https://facebook.com/vegaysanchez" class="social-link" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://wa.me/51997754542" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                        <li><a href="index.html#servicios">Servicios</a></li>
+                        <li><a href="experiencia.html">Experiencia</a></li>
+                        <li><a href="oportunidad-laboral.html">Oportunidad Laboral</a></li>
+                        <li><a href="contacto.html">Contáctenos</a></li>
+                        <li><a href="dashboard.html" style="color: var(--accent-light); font-weight: 600;"><i class="fas fa-th-large" aria-hidden="true"></i> Plataforma SGAF</a></li>
+                        <li><a href="tutorial-campo.html" style="color: #f8fafc; font-weight: 600;"><i class="fas fa-book-reader" aria-hidden="true"></i> Tutorial de Campo</a></li>
+                        <li><a href="privacidad.html">Privacidad y NDA (Ley 29733)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contacto Oficial</h3>
+                    <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> <span>Calle Central Mz. B Lt. 17 Of. 301, Urb. Los Girasoles, La Molina, Lima — Perú</span></p>
+                    <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+51997754542">+51 997 754 542</a></p>
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:gvega@vegaysanchez.com">gvega@vegaysanchez.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2026</span> Vega y Sánchez Consultores S.A.C. (RUC 20536779320) — Todos los derechos reservados.</p>
+                <p class="mono-tag">SGAF-V&amp;S v5.5.0 · Lima, Perú</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <a href="https://wa.me/51997754542" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp con Vega y Sánchez">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+</body>
+
+</html>

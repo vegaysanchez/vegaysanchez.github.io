@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#040b16">
+    <link rel="canonical" href="https://vegaysanchez.github.io/inventarios.html">
+    <meta name="description"
+        content="Inventario Físico y Conciliación Contable de Activos Fijos (NIC 16 / SBN) y Existencias (NIC 2) - Vega y Sánchez Consultores S.A.C. (RUC 20536779320). Control patrimonial con tecnología láser y PWA.">
+    <meta name="keywords"
+        content="inventarios, activos fijos, control de existencias, conciliación contable, nic 16, nic 2, sbn, ple 7.1, kardex, peru">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vegaysanchez.github.io/inventarios.html">
+    <meta property="og:title" content="Inventarios de Activos Fijos y Existencias | Vega y Sánchez Consultores S.A.C.">
+    <meta property="og:description"
+        content="Gestión integral de inventarios: Activos Fijos (NIC 16 / SBN) y Existencias (NIC 2). Etiquetado láser, conciliación ERP y auditoría SUNAT.">
+    <meta property="og:image" content="https://vegaysanchez.github.io/img/vanguard-hero-industrial.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <title>Inventarios de Activos Fijos y Existencias | Vega y Sánchez Consultores S.A.C.</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header" id="navbar">
+        <div class="header-inner">
+            <a href="index.html" class="brand-pill" aria-label="Vega y Sánchez Consultores S.A.C. — Inicio">
+                <img src="img/logo.png" alt="Vega y Sánchez Consultores S.A.C." class="nav-logo-img" width="204" height="110">
+            </a>
+
+            <nav class="site-nav" aria-label="Navegación principal">
+                <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                    <span>Menú</span>
+                </button>
+
+                <ul id="site-menu" class="site-menu" popover="auto">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="quienes-somos.html" class="nav-link">Quiénes Somos</a></li>
+                    <li class="nav-dropdown">
+                        <button class="dropdown-trigger active" aria-current="page" type="button" aria-expanded="false" aria-controls="services-menu" popovertarget="services-menu">
+                            <span>Servicios</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul id="services-menu" class="dropdown-list">
+                            <li><a href="inventarios.html#activos-fijos">Inventario físico y conciliación del activo fijo</a></li>
+                            <li><a href="inventarios.html#existencias">Inventario físico y conciliación de existencias</a></li>
+                            <li><a href="valuaciones.html">Tasación de activos fijos y existencias</a></li>
+                            <li><a href="saneamiento.html">Digitación y escaneo documental SUNAT</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="software.html" class="nav-link">Tecnología SGAF</a></li>
+                    <li><a href="experiencia.html" class="nav-link">Experiencia</a></li>
+                    <li><a href="oportunidad-laboral.html" class="nav-link">Talento</a></li>
+                    <li><a href="contacto.html" class="nav-link btn-nav">Contáctenos</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <main>
+        <header class="page-header">
+            <picture class="page-header-media">
+                <source srcset="img/vanguard-hero-industrial.webp" type="image/webp">
+                <img src="img/vanguard-hero-industrial.jpg" alt="Planta industrial auditada por Vega y Sánchez Consultores S.A.C."
+                    width="1600" height="900" fetchpriority="high" decoding="async">
+            </picture>
+            <div class="page-header-scrim" aria-hidden="true"></div>
+            <div class="container header-content">
+                <span class="badge-normative"><i class="fas fa-barcode" aria-hidden="true"></i> Control Patrimonial &amp; Almacenes</span>
+                <h1>Inventario Físico y Conciliación Contable</h1>
+                <p>Levantamiento de precisión en campo, conciliación algorítmica ERP y sustento normativo completo para Activos Fijos (NIC 16 / SBN) y Existencias (NIC 2).</p>
+                <div style="display: flex; justify-content: center; gap: 0.9rem; margin-block-start: 1.5rem; flex-wrap: wrap;">
+                    <a href="#activos-fijos" class="btn btn-gold"><i class="fas fa-boxes" aria-hidden="true"></i> Activos Fijos (NIC 16)</a>
+                    <a href="#existencias" class="btn btn-ghost-dark"><i class="fas fa-warehouse" aria-hidden="true"></i> Existencias (NIC 2)</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- SECCIÓN 1: ACTIVOS FIJOS -->
+        <section class="section bg-white" id="activos-fijos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Servicio Oficial 1 · NIC 16 / SBN / PLE 7.1</span>
+                    <h2 class="section-title">Inventario Físico y Conciliación Contable del Activo Fijo</h2>
+                    <p class="section-subtitle">Etiquetado industrial duradero, captura de series fabriles y cruce algorítmico contra libros contables SAP, Oracle, Concar o Spring.</p>
+                </div>
+
+                <div class="bento-grid-4">
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">CODE 128B · QR · 3M</span>
+                        <div class="card-icon-wrap"><i class="fas fa-barcode" aria-hidden="true"></i></div>
+                        <h3>Plaqueteo y Etiquetado Duradero</h3>
+                        <p>Etiquetas de poliéster plata con adhesivo industrial 3M o placas metálicas remachadas con pop-rivets de acero para maquinaria pesada y flotas.</p>
+                        <span class="mono-tag" style="color: var(--primary-color); font-size: 0.8rem;">Alta adherencia industrial</span>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">ALGORITMO HÚNGARO</span>
+                        <div class="card-icon-wrap"><i class="fas fa-project-diagram" aria-hidden="true"></i></div>
+                        <h3>Conciliación Algorítmica ERP</h3>
+                        <p>Cruce automatizado campo vs. libros clasificando concordantes, traslados internos, altas, sobrantes, faltantes netos y componentes padre-hijo NIC 16.43.</p>
+                        <span class="mono-tag" style="color: var(--primary-color); font-size: 0.8rem;">SAP · Oracle · Concar</span>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">RNT · ART. 43° LIR</span>
+                        <div class="card-icon-wrap"><i class="fas fa-clipboard-check" aria-hidden="true"></i></div>
+                        <h3>Calificación de Estado Físico</h3>
+                        <p>Evaluación técnica del estado de conservación (Bueno, Regular, Malo, Chatarra) con determinación sustentada de causales de baja tributaria SUNAT.</p>
+                        <span class="mono-tag" style="color: var(--primary-color); font-size: 0.8rem;">Respaldo colegiado CIP/CTP</span>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">PLE 070100 · 070400</span>
+                        <div class="card-icon-wrap"><i class="fas fa-file-excel" aria-hidden="true"></i></div>
+                        <h3>Entregables SUNAT PLE 7.1 y 7.4</h3>
+                        <p>Base homologada al Libro de Activos Fijos Electrónico (36 campos exactos), Leasing (11 campos), centros de costo, custodios y anexos fotográficos.</p>
+                        <span class="mono-tag" style="color: var(--primary-color); font-size: 0.8rem;">Validación estructural PLE 5.2</span>
+                    </article>
+                </div>
+
+                <div class="about-grid" style="margin-block-start: 3.5rem;">
+                    <div>
+                        <span class="eyebrow">Cobertura Operativa</span>
+                        <h3 style="font-size: 1.65rem; margin-block-end: 1rem;">Modalidades de Ejecución</h3>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span><strong>Inventario General (100%):</strong> Censo integral en todas las sedes para cierres anuales, fusiones o auditorías externas.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span><strong>Inventario Selectivo:</strong> Muestreo estratificado en maquinaria amarilla, flotas vehiculares o equipamiento TI crítico.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span><strong>Inventario Permanente:</strong> Programas cíclicos mensuales o trimestrales sin detener la operación productiva.</span></li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i><span><strong>Entrega / Recepción de Cargo:</strong> Verificación formal por cambio de administración, custodios o recepción de obra.</span></li>
+                        </ul>
+                    </div>
+                    <figure class="photo-frame-card reveal-card">
+                        <img src="img/img-servicios_optimized.jpg"
+                            alt="Brigada Vega y Sánchez ejecutando inventario físico en almacén industrial"
+                            width="1000" height="800" loading="lazy" decoding="async">
+                        <figcaption class="photo-frame-caption">
+                            <span><strong>Levantamiento en Sitio</strong> · Brigada propia con chaleco institucional</span>
+                            <span class="mono-tag">100% EN CAMPO</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: EXISTENCIAS (NIC 2) -->
+        <section class="section bg-light cv-section" id="existencias">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Servicio Oficial 2 · NIC 2 · KARDEX PLE 12.1</span>
+                    <h2 class="section-title">Inventario Físico y Conciliación de Existencias</h2>
+                    <p class="section-subtitle">Control riguroso en almacenes de materia prima, productos terminados, suministros y repuestos bajo normativa internacional NIC 2.</p>
+                </div>
+
+                <div class="bento-grid-4">
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">DOBLE CONTEO CIEGO</span>
+                        <div class="card-icon-wrap"><i class="fas fa-boxes" aria-hidden="true"></i></div>
+                        <h3>Conteo Ciego por Barrido</h3>
+                        <p>Doble conteo independiente con computadoras portátiles, lectores láser y plataforma SGAF para garantizar objetividad total sin sesgo de stock contable.</p>
+                        <span class="mono-tag" style="color: var(--primary-color); font-size: 0.8rem;">Almacenes &amp; Cámaras Frío</span>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">SKU · LOTE · FEFO</span>
+                        <div class="card-icon-wrap"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+                        <h3>Trazabilidad por Lote y Vencimiento</h3>
+                        <p>Control minucioso por SKU, ubicación rack, lote y fecha de caducidad (FIFO/FEFO), alertando existencias próximas a vencer o inmovilizadas.</p>
+                        <span class="mono-tag" style="color: var(--primary-color); font-size: 0.8rem;">100% Trazable</span>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">ART. 21° INC. C RIR</span>
+                        <div class="card-icon-wrap"><i class="fas fa-percent" aria-hidden="true"></i></div>
+                        <h3>Sustento Técnico de Mermas</h3>
+                        <p>Cuantificación de mermas técnicas dentro del rango operativo y elaboración de Informe Técnico suscrito por profesional colegiado independiente.</p>
+                        <span class="mono-tag" style="color: var(--primary-color); font-size: 0.8rem;">Fehaciencia Tributaria</span>
+                    </article>
+
+                    <article class="service-card reveal-card">
+                        <span class="card-badge-mono">D.S. N° 086-2020-EF</span>
+                        <div class="card-icon-wrap"><i class="fas fa-trash-alt" aria-hidden="true"></i></div>
+                        <h3>Desmedros y Destrucción SUNAT</h3>
+                        <p>Gestión integral de expedientes para deducción de desmedros: comunicación previa a SUNAT (mín. 2 días hábiles), informe sustentatorio (hasta 10 UIT) o acta notarial (&gt; 10 UIT).</p>
+                        <span class="mono-tag" style="color: var(--primary-color); font-size: 0.8rem;">Escudo Fiscal 29.5%</span>
+                    </article>
+                </div>
+
+                <div class="about-grid" style="margin-block-start: 3.5rem;">
+                    <figure class="photo-frame-card reveal-card">
+                        <img src="img/img-sercio-2_optimized.jpg"
+                            alt="Consultores Vega y Sánchez supervisando conteo ciego en almacén corporativo"
+                            width="1000" height="800" loading="lazy" decoding="async">
+                        <figcaption class="photo-frame-caption">
+                            <span><strong>Corte Documentario &amp; Kardex</strong> · Conciliación PLE 12.1</span>
+                            <span class="mono-tag">NIC 2</span>
+                        </figcaption>
+                    </figure>
+                    <div>
+                        <span class="eyebrow">Integridad Contable</span>
+                        <h3 style="font-size: 1.65rem; margin-block-end: 1rem;">Protocolo de Corte Documentario</h3>
+                        <p style="color: var(--text-light); margin-block-end: 1.25rem;">
+                            Antes del primer conteo en almacén, fijamos la foto exacta de corte documentario evitando que movimientos posteriores alteren la conciliación contra el Kardex valorizado:
+                        </p>
+                        <div class="rnt-pipeline" style="grid-template-columns: 1fr 1fr; margin-block: 0;">
+                            <div class="rnt-node"><code>01 · GUÍAS INGRESO</code><p style="font-size: 0.86rem; color: var(--text-light);">Registro de la última guía de remisión recibida.</p></div>
+                            <div class="rnt-node"><code>02 · GUÍAS SALIDA</code><p style="font-size: 0.86rem; color: var(--text-light);">Corte exacto de despachos y vales internos.</p></div>
+                            <div class="rnt-node"><code>03 · DOBLE BARRIDO</code><p style="font-size: 0.86rem; color: var(--text-light);">Reconteo automático de diferencias detectadas.</p></div>
+                            <div class="rnt-node"><code>04 · ACTA BIPARTITA</code><p style="font-size: 0.86rem; color: var(--text-light);">Firma de cierre de campo con Veedor y Jefatura.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section cv-section">
+            <div class="cta-content">
+                <span class="eyebrow" style="color: var(--accent-light);">Presupuesto a Medida</span>
+                <h2>¿Necesita ejecutar un inventario físico con resultados auditables?</h2>
+                <p>Desplegamos brigadas certificadas y plataforma SGAF propia en cualquier región del Perú con entregas rápidas y conciliación exacta.</p>
+                <a href="contacto.html" class="btn btn-white">Solicitar Cotización de Inventario</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <img src="img/logo.png" alt="Vega y Sánchez Consultores S.A.C." width="204" height="110" loading="lazy">
+                        <span>Vega y Sánchez Consultores S.A.C.</span>
+                    </div>
+                    <p>Consultoría de Gestión Integral del Activo Fijo y Existencias (RUC 20536779320). Comprometidos con la excelencia pericial y la satisfacción de nuestros clientes en todo el Perú.</p>
+                    <div class="footer-social">
+                        <a href="https://facebook.com/vegaysanchez" class="social-link" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://wa.me/51997754542" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                        <li><a href="index.html#servicios">Servicios</a></li>
+                        <li><a href="experiencia.html">Experiencia</a></li>
+                        <li><a href="oportunidad-laboral.html">Oportunidad Laboral</a></li>
+                        <li><a href="contacto.html">Contáctenos</a></li>
+                        <li><a href="dashboard.html" style="color: var(--accent-light); font-weight: 600;"><i class="fas fa-th-large" aria-hidden="true"></i> Plataforma SGAF</a></li>
+                        <li><a href="tutorial-campo.html" style="color: #f8fafc; font-weight: 600;"><i class="fas fa-book-reader" aria-hidden="true"></i> Tutorial de Campo</a></li>
+                        <li><a href="privacidad.html">Privacidad y NDA (Ley 29733)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contacto Oficial</h3>
+                    <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> <span>Calle Central Mz. B Lt. 17 Of. 301, Urb. Los Girasoles, La Molina, Lima — Perú</span></p>
+                    <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+51997754542">+51 997 754 542</a></p>
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:gvega@vegaysanchez.com">gvega@vegaysanchez.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2026</span> Vega y Sánchez Consultores S.A.C. (RUC 20536779320) — Todos los derechos reservados.</p>
+                <p class="mono-tag">SGAF-V&amp;S v5.5.0 · Lima, Perú</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <a href="https://wa.me/51997754542" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp con Vega y Sánchez">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+</body>
+
+</html>
