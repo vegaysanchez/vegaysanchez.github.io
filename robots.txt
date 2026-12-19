@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /campo.html
+Sitemap: https://vegaysanchez.github.io/sitemap.xml
